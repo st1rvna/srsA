@@ -10,13 +10,12 @@
         android:id="@+id/etInput"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Введите текст для передачи"
+        android:hint="Введите текст для СРС"
         android:inputType="text" />
 
     <Button
         android:id="@+id/btnSend"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="20dp"
-        android:text="Передать данные" />
+        android:text="Отправить данные" />
 </LinearLayout>

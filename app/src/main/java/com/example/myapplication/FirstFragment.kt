@@ -15,14 +15,15 @@ class FirstFragment : Fragment(R.layout.fragment_first) {
 
         btnSend.setOnClickListener {
             val text = etInput.text.toString()
+
             val bundle = Bundle()
-            bundle.putString("user_key", text)
+            bundle.putString("srs_key", text)
 
             val secondFragment = SecondFragment()
             secondFragment.arguments = bundle
 
             parentFragmentManager.beginTransaction()
-                .replace(R.id.fragment_container, secondFragment)
+                .replace(R.id.container, secondFragment)
                 .addToBackStack(null)
                 .commit()
         }

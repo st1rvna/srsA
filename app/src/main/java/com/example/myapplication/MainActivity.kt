@@ -10,7 +10,7 @@ class MainActivity : AppCompatActivity() {
 
         if (savedInstanceState == null) {
             supportFragmentManager.beginTransaction()
-                .add(R.id.fragment_container, FirstFragment())
+                .add(R.id.container, FirstFragment())
                 .commit()
         }
     }

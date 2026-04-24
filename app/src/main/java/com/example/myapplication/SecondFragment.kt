@@ -13,11 +13,10 @@ class SecondFragment : Fragment(R.layout.fragment_second) {
         val tvResult = view.findViewById<TextView>(R.id.tvResult)
         val btnBack = view.findViewById<Button>(R.id.btnBack)
 
-        val receivedText = arguments?.getString("user_key")
-        tvResult.text = receivedText
+        val data = arguments?.getString("srs_key")
+        tvResult.text = data
 
         btnBack.setOnClickListener {
-
             parentFragmentManager.popBackStack()
         }
     }
